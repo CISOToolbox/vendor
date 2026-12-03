@@ -3,6 +3,48 @@
 Every release has its section here, written at release time from the
 changes since the previous one and published as the GitHub release notes.
 
+## 1.7.0 — 2026-12-02
+
+### Added
+
+- The shared directory serves the organisation's functions and, on request, the people who left; the pickers no longer offer people who left (shared)
+- A bulk selection can stand for more items than its keys, with a change callback (shared)
+- Finding view target can link to a page (shared)
+- Typed date field and calendar for every date input (frontend)
+
+### Fixed
+
+- A modal window takes the size it asks for (shared)
+- A third party's link waits for the project
+- A derogation load redraws whichever page uses it
+- Only the latest derogation load is kept
+- A webapp mends only revocations that have no date, not one made with no evaluator named
+- An automatic revocation is journaled, and a webapp's older revocations get their who and when at load
+- A derogation's revocation has its own who and when, the approval stays
+- A language is read with its surrounding spaces removed (ai)
+- The remaining texts held in one language are English
+- The collection prompt names the trust page in English
+- The last shared texts come from the dictionaries (front)
+- Texts held in one language are English
+- The shared widgets take their texts from the dictionaries (front)
+- Prompts are written in English and name the language of the answer (ai)
+- Digest e-mails, sync errors and the default project name are written in English (api)
+- The donut sublabel, never drawn, keeps one language (dashboard)
+- Generated measures, findings and register checks are written in English (api)
+- Module texts follow the interface language (dashboard)
+- The error messages of every module are written in English (api)
+- Filter pills are 36 px high under 768 px (frontend)
+- Finding view target styled by shared classes (shared)
+- Scope the date guard to its modal or form (frontend)
+- Date field labels and helpers (vendor,risk,pilot)
+- Show a visible message under an invalid date entry (frontend)
+- Keep the calendar open while it re-renders (frontend)
+
+### Tests
+
+- Each route hands the language of its request to the prompt (ai)
+- The prompt is read for every spelling of the language (ai)
+
 ## 1.6.0 — 2026-11-07
 
 ### Added
